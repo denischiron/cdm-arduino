@@ -14,7 +14,7 @@ void Sensor::update() {
 
   sensorValue = digitalRead(sensorPin); // Integer
 
-   if (sensorValue == 1) {
+   if (sensorValue == 0) {
     XInput.press(gamepadButton);
   } else {
     XInput.release(gamepadButton);

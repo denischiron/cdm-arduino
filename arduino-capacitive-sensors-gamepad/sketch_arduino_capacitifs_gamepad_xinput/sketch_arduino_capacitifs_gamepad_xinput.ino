@@ -19,7 +19,7 @@ Sensor sensor1(3, BUTTON_Y);
 Sensor sensor2(4, BUTTON_B);
 Sensor sensor3(5, BUTTON_A);
 Sensor sensor4(6, BUTTON_X);
-Sensor sensor5(7, DPAD_UP);
+Sensor sensor5(7, BUTTON_LB);
 
 
 void setup() {
